@@ -1,4 +1,4 @@
-편집용 LaTeX ZIP은 GitHub 릴리스의 버전 고정 파일입니다.
-https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper-source/paper-source-r4-189ebe6a8d47.zip
-SHA-256  189ebe6a8d477e62390685eec13ee37adf82561c93b841ae67406fea375b052c
-PDF SHA-256  204f143dacda4de836a1753d2848f95877b8227ffd8ebc98d450d5b061b8665b
+편집용 LaTeX 소스는 GitHub 릴리스의 파일입니다.
+https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper/paper-source-b9d72a7f9023.zip
+SHA-256  b9d72a7f9023493e868e28b737a3ddce5df47cdbcd0bb58d927b16e7f88f865e
+PDF SHA-256  2d35c19700534d2a6162bbe6acb6517e4cce70d42752da4cb45b2dffb99618a7
