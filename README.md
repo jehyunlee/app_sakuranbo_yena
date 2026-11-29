@@ -1,8 +1,12 @@
 # 사쿠란보 청음실
 
-[공개 청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report.pdf?v=eed3c00f3953) · [LaTeX 원고](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper-source/paper-source-r3-eda35d64adc3.zip)
+[공개 청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report.pdf?v=d8c13194de40) · [LaTeX 원고](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper-source/paper-source-r3-fed2396a5a77.zip)
 
 오오츠카 아이 원곡과 최예나·리례·왕보라의 한국어 가창을 원곡 시간축에서 비교합니다. 가수 선택과 위치를 URL에 공유할 수 있습니다.
+
+## 서론과 1차 출처
+
+[원곡과 최예나의 리메이크](https://app.jehyunlee.dev/sakuranbo_yena/#paper-intro)에서 음반사 발매 기록, 오리콘 자체 집계, 아이즈원·최예나의 공식 약력과 제작사 자료를 확인할 수 있습니다. 가사 대조 자료와 초 단위 분석에 쓴 영상은 구분합니다.
 
 ## 일본어 원곡과 번안 세 종 개정판
 
