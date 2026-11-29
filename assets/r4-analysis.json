@@ -1,0 +1,66 @@
+{
+  "newID": "6lUYrizFolE",
+  "oldID": "ivXd68jH3LY",
+  "shiftSeconds": 0.004276,
+  "durationSeconds": 243.83274376417233,
+  "oldDuration": 242.7181859410431,
+  "tailSeconds": 1.1102818231292417,
+  "acceptedWaveformWindows": 239,
+  "lexSlots": 960,
+  "priorTimed": 343,
+  "currentTimed": 284,
+  "currentNull": 676,
+  "withdrawnFromFormerTimed": 59,
+  "slotStatus": {
+    "hold": 660,
+    "acoustic": 98,
+    "model": 186,
+    "inspect": 16
+  },
+  "fixedBridgeN": 1284,
+  "fixedTimedN": 367,
+  "separateCorrections": 3,
+  "fixedBilateralN": 31,
+  "uniqueBilateralPositions": 28,
+  "commonTimedPositions": 38,
+  "commonBilateral": [
+    "14:23"
+  ],
+  "example": [
+    {
+      "singer": "최예나",
+      "jp": 83.252,
+      "native": 74.25038,
+      "coverOnRef": 83.3447506,
+      "delayMs": 92.7506
+    },
+    {
+      "singer": "리례",
+      "jp": 83.252,
+      "native": 74.69131,
+      "coverOnRef": 83.3330798,
+      "delayMs": 81.0798
+    },
+    {
+      "singer": "왕보라",
+      "jp": 83.252,
+      "native": 74.18863,
+      "coverOnRef": 83.31693437,
+      "delayMs": 64.9344
+    }
+  ],
+  "maskedPeaks": 344,
+  "peakMatches": [
+    153,
+    127,
+    145
+  ],
+  "lyricPhrases": 36,
+  "rows": 42,
+  "validatedIds": [
+    "6lUYrizFolE",
+    "S5dTQf2y3iA",
+    "tn-9haeomyI",
+    "Or4NSeldnBM"
+  ]
+}
