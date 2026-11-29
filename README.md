@@ -1,8 +1,14 @@
 # 사쿠란보 청음실
 
-[공개 청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report.pdf) · [LaTeX 원고](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper-source/paper-source.zip)
+[공개 청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report.pdf?v=eed3c00f3953) · [LaTeX 원고](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper-source/paper-source-r3-eda35d64adc3.zip)
 
 오오츠카 아이 원곡과 최예나·리례·왕보라의 한국어 가창을 원곡 시간축에서 비교합니다. 가수 선택과 위치를 URL에 공유할 수 있습니다.
+
+## 일본어 원곡과 번안 세 종 개정판
+
+[개정 비교](https://app.jehyunlee.dev/sakuranbo_yena/#r3-comparison) · [다섯 파트 해설](https://app.jehyunlee.dev/sakuranbo_yena/#analysis-1) · [논문과 검산 자료](https://app.jehyunlee.dev/sakuranbo_yena/#r3-files)
+
+가사 어휘 IPA 배열, 모음핵 수, 녹음의 시작 시차와 강도 피크를 따로 비교합니다. 세 번안 모두에 시작 후보가 있는 원곡 위치 51곳 중 양측 변화점이 모든 번안에서 지지한 곳은 #14 제목어의 첫 /s/(83.248초) 한 곳입니다. 미정은 0이 아니며 가창자의 발음 능력이나 청취 선호를 평가하지 않았습니다. 논문 42쪽, 그림 8개·표 19개.
 
 ## 재생과 공개 자료
 
