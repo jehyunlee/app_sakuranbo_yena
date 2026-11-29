@@ -1,6 +1,6 @@
 # 사쿠란보 청음실
 
-[청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report-2d35c19700534d2a.pdf) · [LaTeX 소스](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper/paper-source-b9d72a7f9023.zip)
+[청음실](https://app.jehyunlee.dev/sakuranbo_yena/) · [논문 PDF](https://app.jehyunlee.dev/sakuranbo_yena/assets/report-071b29571387eeed.pdf) · [LaTeX 소스](https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper/paper-source-1addbd6d35dd.zip)
 
 오오츠카 아이의 〈사쿠란보〉 원곡과 최예나·리례·왕보라의 한국어 가창을 같은 원곡 시간축에서 번갈아 듣고 비교하는 청음실입니다. 가수 선택과 위치를 URL로 공유할 수 있습니다.
 
