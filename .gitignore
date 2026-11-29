@@ -1,0 +1,12 @@
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+library.json
+_recordings/
+.DS_Store
