@@ -1,4 +1,4 @@
 편집용 LaTeX 소스는 GitHub 릴리스의 파일입니다.
-https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper/paper-source-b9d72a7f9023.zip
-SHA-256  b9d72a7f9023493e868e28b737a3ddce5df47cdbcd0bb58d927b16e7f88f865e
-PDF SHA-256  2d35c19700534d2a6162bbe6acb6517e4cce70d42752da4cb45b2dffb99618a7
+https://github.com/jehyunlee/app_sakuranbo_yena/releases/download/paper/paper-source-1addbd6d35dd.zip
+SHA-256  1addbd6d35dd79f8af63d76ac84bb51212c54f16c3b480a4f12ef92389083a2d
+PDF SHA-256  071b29571387eeed988898add073da26d87676f629e3de3568e447a00402f786
